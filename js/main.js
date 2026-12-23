@@ -11,8 +11,8 @@
    * Replace the bracketed placeholders with live contact details before publishing.
    */
   const SITE_CONFIG = {
-    contactName: 'Durkesh',
-    contactRole: 'Preconstruction Estimator',
+    contactName: 'Estimating Team',
+    contactRole: 'Preconstruction Services',
     email: '[Insert email]',
     phone: '[Insert phone]',
     website: '[Insert website]'
@@ -171,51 +171,47 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Live US Central Time Overlap Indicator (2:30 AM – 11:30 AM CT)
+     4. Simple Contact Page Form (contact.html)
      ------------------------------------------------------------------------ */
-  function initCentralTimeStatus() {
-    const badge = document.getElementById('ct-status-badge');
-    const textEl = document.getElementById('ct-status-text');
-    if (!badge || !textEl) return;
+  function initSimpleContactForm() {
+    const form = document.getElementById('contact-simple-form');
+    if (!form) return;
 
-    function updateStatus() {
-      try {
-        const now = new Date();
-        const parts = new Intl.DateTimeFormat('en-US', {
-          timeZone: 'America/Chicago',
-          hour: '2-digit',
-          minute: '2-digit',
-          hour12: false
-        }).formatToParts(now);
+    const nameEl = document.getElementById('c-name');
+    const emailEl = document.getElementById('c-email');
+    const phoneEl = document.getElementById('c-phone');
+    const msgEl = document.getElementById('c-message');
+    const statusEl = document.getElementById('c-status');
 
-        const hour = parseInt(parts.find((p) => p.type === 'hour').value, 10) % 24;
-        const minute = parseInt(parts.find((p) => p.type === 'minute').value, 10);
-        const totalMinutes = hour * 60 + minute;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = nameEl ? nameEl.value.trim() : '';
+      const email = emailEl ? emailEl.value.trim() : '';
+      const phone = phoneEl ? phoneEl.value.trim() : '';
+      const msg = msgEl ? msgEl.value.trim() : '';
 
-        const formattedCt = new Intl.DateTimeFormat('en-US', {
-          timeZone: 'America/Chicago',
-          hour: 'numeric',
-          minute: '2-digit',
-          hour12: true
-        }).format(now);
-
-        // Working hours from PDF: 2:30 AM (150 min) to 11:30 AM (690 min) US Central Time
-        const isOverlap = totalMinutes >= 150 && totalMinutes < 690;
-
-        if (isOverlap) {
-          badge.classList.remove('is-standby');
-          textEl.textContent = `Estimating team live now · ${formattedCt} CT (2:30 AM – 11:30 AM CT)`;
-        } else {
-          badge.classList.add('is-standby');
-          textEl.textContent = `Now ${formattedCt} CT · 2:30 AM – 11:30 AM CT (adjustable morning to evening)`;
+      if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !msg) {
+        if (statusEl) {
+          statusEl.textContent = 'Please fill in your name, a valid email address, and your message.';
+          statusEl.style.color = '#b42318';
         }
-      } catch (_err) {
-        textEl.textContent = 'Team hours: 2:30 AM – 11:30 AM US Central Time';
+        return;
       }
-    }
 
-    updateStatus();
-    setInterval(updateStatus, 60000);
+      const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\nPhone: ${phone || 'Not provided'}\n\nMessage:\n${msg}`
+      );
+      const subject = encodeURIComponent(`Website Inquiry from ${name}`);
+      const mailto = isConfigured(SITE_CONFIG.email)
+        ? `mailto:${SITE_CONFIG.email}?subject=${subject}&body=${body}`
+        : `mailto:?subject=${subject}&body=${body}`;
+
+      if (statusEl) {
+        statusEl.style.color = 'var(--brand-emerald-dark)';
+        statusEl.innerHTML = `Thank you, ${name}. Your message is ready — <a class="contact-meta__link" href="${mailto}">open in your email client</a> to send.`;
+      }
+      form.reset();
+    });
   }
 
   /* ------------------------------------------------------------------------
@@ -403,7 +399,8 @@
       }
     }
 
-    setInquiryType(typeInput.value || 'Free Sample Project');
+    const urlMode = new URLSearchParams(window.location.search).get('mode');
+    setInquiryType(urlMode === 'call' ? 'Discovery Call' : (typeInput.value || 'Free Sample Project'));
 
     toggleBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -496,11 +493,10 @@
       const lines = [
         `Sri Varu & Co. — ${inquiryType}`,
         `----------------------------------------`,
-        `Attention: ${SITE_CONFIG.contactName} (${SITE_CONFIG.contactRole})`,
         `From: ${nameEl.value.trim()} — ${companyEl.value.trim()}`,
         `Work Email: ${emailEl.value.trim()}`,
         `Mobile Number: ${phoneVal}`,
-        `Primary CSI Division: ${scopeEl.value}`,
+        `Primary Service: ${scopeEl.value}`,
         `Preferred Platform: ${platformEl.value}`,
         `Engagement Preference: ${engagement}`
       ];
@@ -762,7 +758,7 @@
     applyContactConfig();
     initHeaderAndNav();
     initScrollspy();
-    initCentralTimeStatus();
+    initSimpleContactForm();
     initScopeFilter();
     initReadinessChecklist();
     initEngagementSelector();

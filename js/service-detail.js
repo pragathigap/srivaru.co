@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Sri Varu & Co. — Individual Service Detail Content & Renderer
+   Sri Varu & Co. — Individual Service Detail Content & Renderer (13 Services)
    ========================================================================== */
 
 (() => {
@@ -8,17 +8,20 @@
   const SERVICES = {
     concrete: {
       number: 'SERVICE 01',
-      csi: 'CSI DIVISION 03 · CONCRETE',
-      title: 'Concrete Estimating',
+      title: 'Concrete',
       lead: 'Accurate cast-in-place, flatwork, structural and site concrete quantity takeoffs and cost estimates built for US commercial and sitework contractors.',
       overview: 'Our concrete estimators review structural, architectural and civil sheets together—flagging footing step-downs, slab thickenings, control joints and spec conflicts in an RFI log before takeoff begins. Every quantity is organized by pour sequence, PSI strength and trade item in your template or ours.',
-      units: ['CY', 'SF', 'LF', 'TON', 'EA'],
+      images: [
+        'assets/services/scopes/concrete/01.jpg',
+        'assets/services/scopes/concrete/02.jpg',
+        'assets/services/scopes/concrete/03.jpg'
+      ],
       scope: [
         'Spread footings, continuous wall footings, grade beams and pile caps',
         'Slabs-on-grade, elevated slabs, thickened edges, ramps and equipment pads',
         'Foundation walls, retaining walls, piers, columns and structural beams',
         'Sidewalks, curbs, gutters, aprons, driveways and concrete paving',
-        'Formwork contact area (SFCA), vapor barriers, expansion joints and anchor bolts',
+        'Formwork contact area, vapor barriers, expansion joints and anchor bolts',
         'Concrete mix designs by PSI, curing compounds, sealers and surface finishes'
       ],
       deliverables: [
@@ -28,16 +31,18 @@
         'Local ready-mix & accessories RFQ tabulation (4+ vendors)',
         'Material pricing & labour production rate build-ups',
         'Addenda revision tracking within 1–2 days'
-      ],
-      defaultScopeOption: 'Division 03 — Concrete'
+      ]
     },
     'rebar-detailing': {
       number: 'SERVICE 02',
-      csi: 'CSI DIVISION 03 20 00 · CONCRETE REINFORCING',
-      title: 'Rebar Detailing & Estimating',
+      title: 'Rebar Detailing',
       lead: 'Precision reinforcing steel takeoffs, bar bending schedules and placement detailing that prevent field shortages and costly change orders.',
-      overview: 'We extract bar sizes, spacings, hooks, lap splices, dowels and welded wire reinforcement directly from structural plans, sections and general notes. Every schedule is checked through our ISO 9001:2015 three-person QA process before submission.',
-      units: ['TON', 'LB', 'LF', 'SF', 'EA'],
+      overview: 'We extract bar sizes, spacings, hooks, lap splices, dowels and welded wire reinforcement directly from structural plans, sections and general notes. Every schedule goes through our three-person QA review before submission.',
+      images: [
+        'assets/services/scopes/rebar-detailing/01.jpg',
+        'assets/services/scopes/rebar-detailing/02.jpg',
+        'assets/services/scopes/rebar-detailing/03.jpg'
+      ],
       scope: [
         'Footing, mat slab, grade beam and foundation wall reinforcing steel',
         'Column, pier, shear wall and elevated slab rebar takeoffs',
@@ -53,16 +58,18 @@
         'Fabricator & steel supplier RFQ comparison',
         'Unit-rate material & labour placement estimating',
         'Fast addenda & revision delta updates'
-      ],
-      defaultScopeOption: 'Division 03 — Concrete'
+      ]
     },
     landscape: {
       number: 'SERVICE 03',
-      csi: 'CSI DIVISION 32 · EXTERIOR IMPROVEMENTS',
-      title: 'Landscape Estimating',
+      title: 'Landscape',
       lead: 'End-to-end quantity takeoffs, vendor RFQs and cost estimating for planting, irrigation, hardscape, walls, sports fields, dog parks and site amenities.',
       overview: 'We estimate the way US landscape and site contractors do. Before takeoff, we send RFIs to your team, the Civil Engineer or the Landscape Architect. For RFQs, we reach out from your company domain to 10–13 local plant nurseries and 4+ material suppliers near the project location for competitive pricing.',
-      units: ['EA', 'SF', 'SY', 'LF', 'CY', 'TON'],
+      images: [
+        'assets/services/scopes/landscape/01.jpg',
+        'assets/services/scopes/landscape/02.jpg',
+        'assets/services/scopes/landscape/03.jpg'
+      ],
       scope: [
         'Trees, shrubs, perennials, groundcovers, ornamental grasses, sod and hydroseeding',
         'Mulch, topsoil, amended planting soil, bed edging, tree pits and staking',
@@ -72,22 +79,24 @@
         'Dog park areas with fiber mulch, synthetic turf, playground amenities and slope-adjusted takeoffs'
       ],
       deliverables: [
-        'Itemized Division 32 takeoff workbook in your template or ours',
+        'Itemized landscape takeoff workbook in your template or ours',
         'Plant & material RFQ tabulation (10–13 plant vendors, 4+ per material)',
-        'Irrigation zone & component schedules (including as-built IRR drawings)',
+        'Irrigation zone & component schedules (including irrigation as-built drawings)',
         'Material pricing & labour production rate cost estimate',
         'Clarification log, assumptions, exclusions and RFI register',
         'Bid-ready proposal & addenda updates in 1–2 days'
-      ],
-      defaultScopeOption: 'Division 32 — Exterior Improvements'
+      ]
     },
     'roofing-siding': {
       number: 'SERVICE 04',
-      csi: 'CSI DIVISION 07 · THERMAL & MOISTURE PROTECTION',
-      title: 'Roofing & Siding Estimating',
+      title: 'Roofing & Siding',
       lead: 'Slope-adjusted roofing takeoffs and exterior cladding estimates covering residential, multi-family and commercial envelopes.',
       overview: 'Our estimators account for roof pitch factors, valleys, hips, ridges, penetrations, flashing details and wall opening deductions so your material orders and crew hours align with actual field installation.',
-      units: ['SQ', 'SF', 'LF', 'EA'],
+      images: [
+        'assets/services/scopes/roofing-siding/01.jpg',
+        'assets/services/scopes/roofing-siding/02.jpg',
+        'assets/services/scopes/roofing-siding/03.jpg'
+      ],
       scope: [
         'Asphalt architectural shingles, standing-seam metal, TPO, EPDM and PVC membranes',
         'Underlayment, ice & water shield, starter strips, ridge vents and cover boards',
@@ -103,16 +112,18 @@
         'Local distributor RFQ comparison (4+ vendors per material)',
         'Material & labour production rate estimate workbook',
         'Addenda impact summary & revised bid numbers'
-      ],
-      defaultScopeOption: 'Full Multi-Division Package'
+      ]
     },
     'painting-finishes': {
       number: 'SERVICE 05',
-      csi: 'CSI DIVISION 09 · FINISHES',
-      title: 'Painting & Finishes Estimating',
+      title: 'Painting & Finishes',
       lead: 'Room-by-room and elevation-based painting, coating and wall finish takeoffs aligned with finish schedules and architectural specs.',
       overview: 'We cross-check floor plans, reflected ceiling plans, interior elevations and finish schedules to capture every coat, substrate type, accent wall, ceiling height factor and exterior surface accurately.',
-      units: ['SF', 'LF', 'GAL', 'EA'],
+      images: [
+        'assets/services/scopes/painting-finishes/01.jpg',
+        'assets/services/scopes/painting-finishes/02.jpg',
+        'assets/services/scopes/painting-finishes/03.jpg'
+      ],
       scope: [
         'Interior wall and ceiling primer, finish coats and accent color breakouts',
         'Exterior stucco, masonry, siding, metal, trim and soffit coatings',
@@ -123,46 +134,50 @@
       ],
       deliverables: [
         'Room-by-room & elevation finish takeoff workbook',
-        'Paint gallonage & coverage breakdown by coat and spec system',
+        'Paint coverage breakdown by coat and spec system',
         'RFI log for finish-schedule conflicts or missing paint codes',
         'Supplier RFQ quotes & competitive material pricing',
         'Labour production rate build-ups by surface & height',
         'Clean bid summary ready for margin & tender review'
-      ],
-      defaultScopeOption: 'Division 09 — Finishes'
+      ]
     },
     insulation: {
       number: 'SERVICE 06',
-      csi: 'CSI DIVISION 07 · THERMAL & ACOUSTIC INSULATION',
-      title: 'Insulation Estimating',
+      title: 'Insulation',
       lead: 'Detailed thermal, acoustic and fire-safing insulation takeoffs organized by R-value, thickness, assembly type and building area.',
       overview: 'We review wall types, roof sections, foundation details and mechanical/acoustic specs so every batt, rigid board and spray-foam zone is quantified with accurate net areas and waste allowances.',
-      units: ['SF', 'BF', 'LF', 'EA'],
+      images: [
+        'assets/services/scopes/insulation/01.jpg',
+        'assets/services/scopes/insulation/02.jpg',
+        'assets/services/scopes/insulation/03.jpg'
+      ],
       scope: [
         'Fiberglass and mineral wool batt insulation by R-value and stud depth',
         'Rigid polyiso, XPS and EPS continuous exterior & under-slab board insulation',
-        'Open-cell and closed-cell spray polyurethane foam (SPF) board-foot takeoffs',
+        'Open-cell and closed-cell spray polyurethane foam (SPF) takeoffs',
         'Blown-in attic and loose-fill cellulose/fiberglass insulation',
         'Sound attenuation batts (SAB) for interior acoustic partitions',
         'Fire-safing, perimeter slab-edge insulation, vapor retarders and air barriers'
       ],
       deliverables: [
         'Assembly-wise insulation takeoff grouped by R-value & thickness',
-        'Board-foot & square-foot material summaries with waste factors',
+        'Material summaries with waste factors & vapor barrier allowances',
         'Pre-takeoff RFI log for missing wall-section R-values',
         'Local insulation distributor RFQ tabulation',
         'Unit-rate material & crew installation pricing',
         'Fast revision tracking when energy or architectural addenda issue'
-      ],
-      defaultScopeOption: 'Full Multi-Division Package'
+      ]
     },
     flooring: {
       number: 'SERVICE 07',
-      csi: 'CSI DIVISION 09 · FLOORING',
-      title: 'Flooring Estimating',
+      title: 'Flooring',
       lead: 'Room-by-room flooring takeoffs with pattern waste, wall base, transitions and substrate prep built for commercial and residential bids.',
       overview: 'We measure net and gross areas directly from floor plans and finish schedules, tracking every flooring code, border, stair tread, moisture mitigation requirement and transition strip.',
-      units: ['SF', 'SY', 'LF', 'EA'],
+      images: [
+        'assets/services/scopes/flooring/01.jpg',
+        'assets/services/scopes/flooring/02.jpg',
+        'assets/services/scopes/flooring/03.jpg'
+      ],
       scope: [
         'Ceramic, porcelain, quarry and natural stone floor & wall tile',
         'Luxury vinyl tile (LVT), VCT, sheet vinyl and rubber athletic flooring',
@@ -173,21 +188,23 @@
       ],
       deliverables: [
         'Room-by-room flooring takeoff grouped by finish code',
-        'Net area + pattern/cut waste calculations & base linear footage',
+        'Net area + pattern/cut waste calculations & base summaries',
         'Marked-up color-coded finish plans on request',
         'Vendor RFQ comparison for flooring & sundries (4+ vendors)',
         'Material pricing & installer labour production rates',
         'Clear assumptions, exclusions and addenda updates'
-      ],
-      defaultScopeOption: 'Division 09 — Finishes'
+      ]
     },
     'doors-windows': {
       number: 'SERVICE 08',
-      csi: 'CSI DIVISION 08 · OPENINGS',
-      title: 'Doors & Windows Estimating',
+      title: 'Doors & Windows',
       lead: 'Comprehensive door, frame, hardware, window and storefront glazing takeoffs verified against schedules, elevations and plan tags.',
       overview: 'Discrepancies between door schedules, floor plans and elevations are one of the biggest bid risks. We cross-verify every opening mark, fire rating, hardware set and glazing type and log RFIs before pricing.',
-      units: ['EA', 'SF', 'LF'],
+      images: [
+        'assets/services/scopes/doors-windows/01.jpg',
+        'assets/services/scopes/doors-windows/02.jpg',
+        'assets/services/scopes/doors-windows/03.jpg'
+      ],
       scope: [
         'Hollow-metal doors & frames, architectural wood doors and fiberglass doors',
         'Finish hardware sets, closers, panic devices, access control prep and seals',
@@ -198,21 +215,23 @@
       ],
       deliverables: [
         'Opening-by-opening Excel schedule reconciled with plans & elevations',
-        'Glazing square-footage & perimeter linear-foot summaries',
+        'Glazing area & perimeter framing summaries',
         'Pre-takeoff RFI log flagging schedule vs. plan conflicts',
         'Distributor & glazing supplier RFQ tabulation',
         'Complete material & installation labour cost estimate',
         'Bid-ready package & addenda revision tracking'
-      ],
-      defaultScopeOption: 'Division 08 — Openings'
+      ]
     },
     electrical: {
       number: 'SERVICE 09',
-      csi: 'CSI DIVISION 26 · ELECTRICAL',
-      title: 'Electrical Estimating',
+      title: 'Electrical',
       lead: 'Fixture counts, distribution gear, conduit and branch-circuit takeoffs structured for commercial, site and renovation electrical bids.',
       overview: 'Our estimators review lighting, power, single-line diagrams, panel schedules and site electrical drawings to build clean, traceable counts and feeder/branch-run measurements.',
-      units: ['EA', 'LF', 'LOT'],
+      images: [
+        'assets/services/scopes/electrical/01.jpg',
+        'assets/services/scopes/electrical/02.jpg',
+        'assets/services/scopes/electrical/03.jpg'
+      ],
       scope: [
         'Interior & exterior lighting fixtures, poles, bases, exit signs and controls',
         'Switchgear, main distribution panels, sub-panels, transformers and disconnects',
@@ -228,16 +247,18 @@
         'Electrical supply house RFQ tabulation (4+ vendors)',
         'Material pricing & labour-unit cost estimating',
         'Fast addenda updates within 1–2 days'
-      ],
-      defaultScopeOption: 'Full Multi-Division Package'
+      ]
     },
     masonry: {
       number: 'SERVICE 10',
-      csi: 'CSI DIVISION 04 · MASONRY',
-      title: 'Masonry Estimating',
+      title: 'Masonry',
       lead: 'Accurate CMU, brick, stone veneer, mortar, grout and reinforcement takeoffs organized by wall type, bond pattern and elevation.',
       overview: 'We measure gross and net masonry areas with opening deductions, lintels, bond beams, control joints and flashing details—giving your estimators dependable unit counts and mason crew hours.',
-      units: ['SF', 'EA', 'CY', 'LF', 'TON'],
+      images: [
+        'assets/services/scopes/masonry/01.jpg',
+        'assets/services/scopes/masonry/02.jpg',
+        'assets/services/scopes/masonry/03.jpg'
+      ],
       scope: [
         'Standard, split-face, burnished and acoustic CMU block by width (4"–12")',
         'Face brick, thin brick, cast stone, cultured stone and natural stone veneer',
@@ -253,16 +274,18 @@
         'Local masonry yard & supplier RFQ comparison',
         'Material & mason labour production rate cost estimate',
         'Bid summary & addenda delta updates'
-      ],
-      defaultScopeOption: 'Division 04 — Masonry'
+      ]
     },
     'drywall-studwall': {
       number: 'SERVICE 11',
-      csi: 'CSI DIVISION 09 · GYPSUM BOARD & METAL/WOOD FRAMING',
-      title: 'Drywall & Studwall Estimating',
+      title: 'Drywall & Studwall',
       lead: 'Partition-by-partition metal/wood stud framing and gypsum board takeoffs sorted by wall type, height, gauge and fire/acoustic rating.',
       overview: 'We measure every partition type to deck or ceiling height, separating regular, moisture-resistant, impact-resistant and Type X fire-rated boards along with tracks, studs, corners and finish levels (Level 1–5).',
-      units: ['SF', 'LF', 'EA'],
+      images: [
+        'assets/services/scopes/drywall-studwall/01.jpg',
+        'assets/services/scopes/drywall-studwall/02.jpg',
+        'assets/services/scopes/drywall-studwall/03.jpg'
+      ],
       scope: [
         'Light-gauge metal studs & tracks by width, gauge and spacing (16"/24" OC)',
         'Wood stud framing, top/bottom plates, headers, blocking and backing',
@@ -273,13 +296,66 @@
       ],
       deliverables: [
         'Wall-type & height-wise framing and drywall takeoff workbook',
-        'Sheet counts, stud/track linear footage & fastener summaries',
+        'Sheet counts, stud/track runs & fastener summaries',
         'Color-coded marked-up partition plans on request',
         'Local drywall supply house RFQ tabulation (4+ vendors)',
         'Material pricing & framer/hanger/taper labour production rates',
         'Clean bid summary & addenda revision updates'
+      ]
+    },
+    paving: {
+      number: 'SERVICE 12',
+      title: 'Paving',
+      lead: 'Detailed asphalt, concrete paving, aggregate base, curb, gutter and striping takeoffs built for civil and sitework bids.',
+      overview: 'Our estimators review civil grading, paving sections, cross-sections and site plans to calculate aggregate base depths, asphalt tonnage, concrete paving thickness, curbs and pavement markings accurately.',
+      images: [
+        'assets/services/scopes/paving/01.jpg',
+        'assets/services/scopes/paving/02.jpg',
+        'assets/services/scopes/paving/03.jpg'
       ],
-      defaultScopeOption: 'Division 09 — Finishes'
+      scope: [
+        'Aggregate base, subbase, crushed stone and geotextile fabric',
+        'Asphalt paving areas, binder/wearing course thicknesses and tonnage',
+        'Heavy-duty and standard-duty concrete paving, aprons and sidewalks',
+        'Curbs, gutters, valley gutters, wheel stops and ADA detectable warnings',
+        'Pavement markings, striping, signage, speed humps and bollards',
+        'Milling, overlay, saw-cutting and paving demolition takeoffs'
+      ],
+      deliverables: [
+        'Section-wise paving & aggregate base Excel takeoff workbook',
+        'Marked-up civil paving sheets on request',
+        'Pre-takeoff RFI log for paving section & grading discrepancies',
+        'Local asphalt plant & aggregate quarry RFQ tabulation',
+        'Material pricing & paving crew production rate estimate',
+        'Addenda tracking & revised quantities within 1–2 days'
+      ]
+    },
+    pipelines: {
+      number: 'SERVICE 13',
+      title: 'Pipelines',
+      lead: 'Complete underground utility, storm drainage, subdrainage, water and sanitary sewer pipeline takeoffs with trenching and structures.',
+      overview: 'We trace every pipe run, invert elevation, slope, fitting, valve, manhole and catch basin across civil utility sheets—calculating trench excavation, bedding, select backfill and tie-in details.',
+      images: [
+        'assets/services/scopes/pipelines/01.jpg',
+        'assets/services/scopes/pipelines/02.jpg',
+        'assets/services/scopes/pipelines/03.jpg'
+      ],
+      scope: [
+        'Storm drainage piping, perforated subdrainage and underdrain systems',
+        'Sanitary sewer mains, laterals, cleanouts, manholes and lift-station tie-ins',
+        'Potable water & fire-line piping, valves, hydrants, tees, bends and thrust blocks',
+        'Catch basins, drop inlets, headwalls, junction boxes and detention structures',
+        'Trench excavation, pipe bedding, haunching, select backfill and spoil haul-off',
+        'Testing, disinfection, dewatering and utility crossing allowances'
+      ],
+      deliverables: [
+        'Pipe-by-pipe utility takeoff organized by size, material & depth',
+        'Structure schedule for manholes, inlets, valves & fittings',
+        'Pre-takeoff RFI log for invert or utility-crossing conflicts',
+        'Pipe & precast supplier RFQ tabulation (4+ vendors)',
+        'Material pricing & utility crew labour production rates',
+        'Bid-ready estimate & addenda updates in 1–2 days'
+      ]
     }
   };
 
@@ -291,7 +367,7 @@
     const slug = params.get('service') || 'concrete';
     const data = SERVICES[slug] || SERVICES.concrete;
 
-    document.title = `${data.title} — Sri Varu & Co. Preconstruction & Estimating`;
+    document.title = `${data.title} Estimating — Sri Varu & Co. Preconstruction Services`;
 
     const setText = (id, text) => {
       const el = document.getElementById(id);
@@ -299,15 +375,20 @@
     };
 
     setText('sd-breadcrumb', data.title);
-    setText('sd-csi', `${data.number} · ${data.csi}`);
+    setText('sd-number', data.number);
     setText('sd-title', data.title);
     setText('sd-lead', data.lead);
     setText('sd-overview', data.overview);
 
-    const unitsEl = document.getElementById('sd-units');
-    if (unitsEl) {
-      unitsEl.innerHTML = data.units
-        .map((u) => `<span class="unit-tag"><strong>${u}</strong></span>`)
+    const galleryEl = document.getElementById('sd-gallery');
+    if (galleryEl && data.images) {
+      galleryEl.innerHTML = data.images
+        .map(
+          (src, idx) =>
+            `<div class="scope-gallery__item">` +
+            `<img src="${src}" alt="${data.title} project scope reference ${idx + 1}" loading="${idx === 0 ? 'eager' : 'lazy'}" decoding="async" />` +
+            `</div>`
+        )
         .join('');
     }
 
@@ -345,7 +426,7 @@
       otherEl.innerHTML = Object.entries(SERVICES)
         .map(([key, item]) => {
           const active = key === slug ? ' is-active' : '';
-          return `<a class="filter-tab${active}" href="service-detail.html?service=${key}">${item.title.replace(' Estimating', '').replace(' & Estimating', '')}</a>`;
+          return `<a class="filter-tab${active}" href="service-detail.html?service=${key}">${item.title}</a>`;
         })
         .join('');
     }
