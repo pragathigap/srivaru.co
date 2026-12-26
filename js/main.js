@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Sri Varu & Co. — Construction & Preconstruction Estimating (CSI Div 03–33)
+   Estim360 by Sri Varu & Co. — Construction & Preconstruction Estimating
    Interactive Behavior & Site Configuration
    ========================================================================== */
 
@@ -491,12 +491,12 @@
       const phoneVal = phoneEl ? phoneEl.value.trim() : 'Not provided';
 
       const lines = [
-        `Sri Varu & Co. — ${inquiryType}`,
+        `Estim360 by Sri Varu & Co. — ${inquiryType}`,
         `----------------------------------------`,
         `From: ${nameEl.value.trim()} — ${companyEl.value.trim()}`,
         `Work Email: ${emailEl.value.trim()}`,
         `Mobile Number: ${phoneVal}`,
-        `Primary Service: ${scopeEl.value}`,
+        `Primary Division: ${scopeEl.value}`,
         `Preferred Platform: ${platformEl.value}`,
         `Engagement Preference: ${engagement}`
       ];

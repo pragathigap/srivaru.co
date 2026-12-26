@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" role="img" aria-label="Estim360 by Sri Varu &amp; Co.">
+  <!-- Architectural Blueprint & Ruler Emblem (Logo #12 style) -->
+  <g transform="translate(2, 4)">
+    <rect x="0" y="0" width="48" height="48" rx="10" fill="#173b56"/>
+    <!-- Left vertical ruler ticks -->
+    <rect x="7" y="9" width="4" height="30" rx="2" fill="#4a9666"/>
+    <rect x="7" y="13" width="7" height="2" rx="1" fill="#bcd86b"/>
+    <rect x="7" y="20" width="6" height="2" rx="1" fill="#bcd86b"/>
+    <rect x="7" y="27" width="7" height="2" rx="1" fill="#bcd86b"/>
+    <rect x="7" y="34" width="6" height="2" rx="1" fill="#bcd86b"/>
+    <!-- Architectural bars / rising structure -->
+    <rect x="19" y="22" width="5.5" height="17" rx="1.8" fill="#ffffff"/>
+    <rect x="27.5" y="14" width="5.5" height="25" rx="1.8" fill="#4a9666"/>
+    <rect x="36" y="9" width="5.5" height="30" rx="1.8" fill="#bcd86b"/>
+  </g>
+  <!-- Wordmark: Estim360 -->
+  <text x="62" y="31" font-family="'Manrope', 'Segoe UI', system-ui, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.8" fill="#14271e">Estim<tspan fill="#1f6841">360</tspan></text>
+  <!-- Sub-label: by Sri Varu & Co. -->
+  <text x="63" y="47" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4" fill="#4f6459">by Sri Varu &amp; Co.</text>
+</svg>
